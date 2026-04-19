@@ -1,12 +1,19 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { Profil } from './profil/profil';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  templateUrl: './app.html',
-  styleUrl: './app.css'
+  standalone: true,
+  imports: [Profil],
+  templateUrl: './app.html'
 })
 export class App {
-  protected readonly title = signal('mon-projet');
+
+  // ========================
+  // Exercice 1
+  // ========================
+  prenom: string = 'Ali';
+  noteMax: number = 20;
+  estEtudiant: boolean = true;
+
 }
